@@ -1,0 +1,7 @@
+langgraph>=0.1.14
+langchain-core>=0.2.22
+langchain-openai>=0.1.17
+langchain-google-genai>=2.0.0
+langgraph-checkpoint>=1.0.0
+tavily-python>=0.3.3
+python-dotenv>=1.0.1
